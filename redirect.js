@@ -1,0 +1,1 @@
+(function(){var m={"sluzby": "/sluzby", "socialne-siete": "/socialne-siete", "o-nas": "/o-nas", "cennik": "/cennik", "kontakt": "/kontakt"},h=location.hash.slice(1);if(m[h])location.replace(m[h]);})();

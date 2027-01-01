@@ -391,3 +391,5 @@
 @media(max-width:850px){.ref-logos{grid-template-columns:1fr}.ref-logos a{aspect-ratio:auto;padding:22px}.ref-logos img{max-height:130px}.ref-logos img[src*=bageris]{max-height:56px;margin:18px 0}}
 
 .legal h2{font-size:clamp(20px,2.6vw,26px);margin:34px 0 10px}.legal p,.legal li{color:var(--muted);line-height:1.7}.legal ul{padding-left:20px}.gdpr{font-size:12px;color:var(--muted);margin:4px 0 0}.gdpr a{text-decoration:underline}
+
+.hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}

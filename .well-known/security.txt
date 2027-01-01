@@ -1,0 +1,4 @@
+Contact: mailto:hopsa.production@gmail.com
+Expires: 2028-01-01T00:00:00.000Z
+Preferred-Languages: sk, en
+Canonical: https://www.hopsa.sk/.well-known/security.txt
